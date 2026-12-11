@@ -70,6 +70,6 @@ window.addEventListener('pageshow',event=>{
  if(state.phase==='bonus'){state.round++;nextRound();}
  else if(state.phase==='playing'&&state.input!=='tap'){state.input='tap';$('#configInput').value='tap';$('#mic').hidden=true;status('GO! タップで続けよう');}
 });
-playButton.dataset.ready='1';playButton.disabled=false;
+playButton.dataset.ready='1';playButton.textContent='▶　PLAY';playButton.disabled=false;
 const bootStatus=$('#bootStatus');if(bootStatus)bootStatus.textContent='';
 
